@@ -2,8 +2,8 @@
 fastapi==0.165.0
 pydantic==2.14.4
 uvicorn==0.54.0
-httpx==0.28.1
-pymongo==4.20.1
+httpx==0.29.0
+pymongo==4.20.2
 python-dotenv==1.2.4
 cryptography==50.0.2
 # Testing (mongomock exercises the MongoDB code path offline, as agents/tests does)
