@@ -4,4 +4,4 @@ langchain-core>=1.9.5,<2
 pydantic>=2.14.4,<3
 pytest>=9.2.0,<10
 httpx>=0.29.0,<1
-cryptography>=46,<51
+cryptography>=51.0.1,<52
