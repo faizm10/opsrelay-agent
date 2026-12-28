@@ -5,7 +5,7 @@ uvicorn==0.55.0
 httpx==0.29.0
 pymongo==4.20.2
 python-dotenv==1.2.4
-cryptography==50.0.2
+cryptography==51.0.1
 # Testing (mongomock exercises the MongoDB code path offline, as agents/tests does)
 mongomock==4.3.0
 pytest==9.2.0
